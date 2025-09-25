@@ -41,10 +41,10 @@ const ContactForm: React.FC = () => {
   return (
     <div className="bg-[#140c1c] rounded-lg p-4 sm:p-10">
       <h1 className="text-bg text-2xl md:text-3xl lg:text-[2.5rem] font-bold">
-        Let's work together
+        Let&apos;s work together
       </h1>
       <p className="text-gray-200 mt-3 lg:text-base text-xs md:text-sm">
-        Let's create something remarkable together. Whether it's a question, an idea, or an opportunity, I'm just a message away.
+        Let&apos;s create something remarkable together. Whether it&apos;s a question, an idea, or an opportunity, I am just a message away.
       </p>
 
       <form ref={form} onSubmit={handleSubmit} className="mt-8 block w-full overflow-hidden">
