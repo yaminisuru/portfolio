@@ -2,14 +2,14 @@ export const BaseInfo = {
     name: "Yamini Suru",
     position: "Full Stack Web Developer",
     description:
-      "I'm a dedicated and passionate developer always eager to explore new technologies.I focus on building intuitive, user-friendly applications with a commitment to continuous learning and innovation.",
+      "I am a dedicated and passionate developer always eager to explore new technologies.I focus on building intuitive, user-friendly applications with a commitment to continuous learning and innovation.",
     profilePic: "/images/hero.jpg",
   };
   
   export const aboutInfo = {
     title: "Crafting Web Application with Passion and Precision",
     description:
-      "Over the course of my academic and professional journey, I’ve worked on a variety of projects, participated in events, and contributed to the tech community. Here are some of the key milestones and accomplishments that have helped shape my career and growth.",
+      "Over the course of my academic and professional journey, I have worked on a variety of projects, participated in events, and contributed to the tech community. Here are some of the key milestones and accomplishments that have helped shape my career and growth.",
     client: "GDG SVECW",
     experience: "3",
     project: "5+",
