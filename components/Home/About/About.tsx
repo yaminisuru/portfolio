@@ -36,22 +36,22 @@ const About = () => {
             </div>
             <div data-aos='zoom-in' data-aos-anchor-placement='top-center'data-aos-delay='150' className='grid grid-cols-2 gap-16 items-center lg:mx-auto'>
                 <div>
-                    <Image src='./images/customer.jpg' alt='Image' width={80} height={80} className='mx-auto'/>
+                    <Image src='/images/customer.jpg' alt='Image' width={80} height={80} className='mx-auto'/>
                     <p className='mt-3 font-bold text-xl text-white text-center'>{aboutInfo.client}</p>
                     <p className='text-base sm:text-lg text-gray-400 text-center '>Active Member </p>
                 </div>
                 <div>
-                    <Image src='./images/experience.png' alt='Image' width={80} height={80} className='mx-auto'/>
+                    <Image src='/images/experience.png' alt='Image' width={80} height={80} className='mx-auto'/>
                     <p className='mt-3 font-bold text-xl text-white text-center'>{aboutInfo.experience}</p>
                     <p className='text-base sm:text-lg text-gray-400 text-center '>Years Experience</p>
                 </div>
                 <div>
-                    <Image src='./images/completed.png' alt='Image' width={80} height={80} className='mx-auto'/>
+                    <Image src='/images/completed.png' alt='Image' width={80} height={80} className='mx-auto'/>
                     <p className='mt-3 font-bold text-xl text-white text-center'>{aboutInfo.project}</p>
                     <p className='text-base sm:text-lg text-gray-400 text-center '>Completed Project</p>
                 </div>
                 <div>
-                    <Image src='./images/rocket.png' alt='Image' width={80} height={80} className='mx-auto'/>
+                    <Image src='/images/rocket.png' alt='Image' width={80} height={80} className='mx-auto'/>
                     <p className='mt-3 font-bold text-xl text-white text-center'>{aboutInfo.website}</p>
                     <p className='text-base sm:text-lg text-gray-400 text-center '>Website Launced</p>
                 </div>
